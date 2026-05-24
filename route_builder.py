@@ -133,6 +133,7 @@ def write_rou_xml(
                 f' route="{route_id}"'
                 f' depart="{depart}"'
                 f' arrival="{arrival}"'
+                f' departLane="best"'
                 f' departSpeed="{dept_speed}" />\n\n'
             )
             written += 1
@@ -195,7 +196,8 @@ def write_trips_xml(
                 f' type="{_xml_attr(vtype)}"'
                 f' depart="{depart}"'
                 f' from="{_xml_attr(edges[0])}"'
-                f' to="{_xml_attr(edges[-1])}" />\n'
+                f' to="{_xml_attr(edges[-1])}"'
+                f' departLane="best" />\n'
             )
             written += 1
 

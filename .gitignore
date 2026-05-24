@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SUMO Outputs
+output/
+victory-output/
+rattanakosin-output/
+*-output/
+*.rou.xml
+*.trips.xml
+*.pkl
+
+# Logs and Data
+*.log
+*.log.*
+*.txt
+!requirements.txt
+!README.md
+
+# OS
+.DS_Store
+Thumbs.db
